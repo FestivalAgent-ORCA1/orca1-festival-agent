@@ -16,11 +16,15 @@ ORCA AI Agent Project에서 ORCA1 팀 5명이 2026년 10월부터 11월까지 �
 
 가입하면 연령대, 좋아하는 지역(최대 3곳), 관심사를 골라요. 관심사는 음악·공연, 음식·먹거리, 빛·야경 같은 12가지 중에서 1~5개를 고를 수 있어요. 홈 화면에서는 고른 취향과 찜한 축제를 바탕으로 축제를 추천하고, 왜 추천했는지도 한 줄로 알려 줘요.
 
-축제 목록에서는 지역, 이름, 분위기로 축제를 찾을 수 있어요. 상세 화면에서는 운영 시간, 요금, 소개와 비슷한 축제를 보여 주고, 버튼 하나로 이 축제의 일정을 바로 만들 수 있어요.
+<p>
+  <img align="top" src="docs/images/home.jpg" width="250" alt="홈 화면">
+  <img align="top" src="docs/images/home-recommend.jpg" width="250" alt="홈 화면의 취향 맞춤 추천">
+</p>
+
+축제 목록에서는 지역, 이름, 분위기로 축제를 찾을 수 있어요. 상세 화면에서는 기간, 장소, 운영 시간, 요금을 보여 주고, "이 축제로 일정 짜기" 버튼으로 바로 일정을 만들 수 있어요.
 
 <p>
-  <img src="docs/images/home.png" width="260" alt="홈 화면">
-  <img src="docs/images/festival-detail.png" width="260" alt="축제 상세 화면">
+  <img align="top" src="docs/images/festival-detail.jpg" width="250" alt="축제 상세 화면">
 </p>
 
 ### 2. AI에게 말로 물어보기
@@ -28,23 +32,47 @@ ORCA AI Agent Project에서 ORCA1 팀 5명이 2026년 10월부터 11월까지 �
 AI 일정 탭에서 평소 말하듯이 물어보면 돼요. "이번 주말"처럼 날짜를 대충 말해도 알아서 날짜를 계산해서 찾아요. 답 아래에는 축제 카드가 붙고, 이어서 물어볼 만한 문장이 버튼으로 나와요.
 
 <p>
-  <img src="docs/images/chat-recommend.png" width="260" alt="AI 채팅으로 축제 추천받기">
+  <img align="top" src="docs/images/chat-recommend.png" width="250" alt="AI 채팅으로 축제 추천받기">
 </p>
 
 ### 3. 하루 일정 받기
 
 갈 축제를 정하고 "일정 짜 줘"라고 하면 축제를 중심으로 점심, 저녁, 관광지, 카페를 넣어 시간표를 만들어 줘요. 방문 날짜를 말하지 않으면 축제 기간 안에서 날짜를 골라 달라고 되묻고, 시간을 말하지 않으면 10시부터 21시까지로 잡아요.
 
-시간표에는 장소마다 머무는 시간과 다음 장소까지 차로 걸리는 시간이 나오고, 지도에 방문 순서가 표시돼요. "카페도 넣어 줘", "6시까지만" 같이 말하면 그 부분만 바꿔서 다시 짜 줘요. 마음에 들면 저장해서 내 일정에서 다시 볼 수 있어요.
+시간표에는 장소마다 머무는 시간과 다음 장소까지 차로 걸리는 시간이 나오고, 지도에 방문 순서가 표시돼요. "카페도 넣어 줘", "6시까지만" 같이 말하면 그 부분만 바꿔서 다시 짜 줘요.
 
 <p>
-  <img src="docs/images/chat-itinerary.png" width="260" alt="AI 채팅으로 일정 만들기">
-  <img src="docs/images/itinerary-map.png" width="260" alt="지도와 시간표">
+  <img align="top" src="docs/images/chat-itinerary.png" width="250" alt="AI 채팅으로 일정 만들기">
+  <img align="top" src="docs/images/itinerary-map.png" width="250" alt="지도와 시간표">
+</p>
+
+마음에 드는 일정은 저장해 두면 내 일정에서 다시 볼 수 있어요. 저장한 일정은 다시 계산하거나 지울 수 있어요.
+
+<p>
+  <img align="top" src="docs/images/schedule-saved.jpg" width="250" alt="저장한 일정">
 </p>
 
 ### 4. 찜하고 알림 받기
 
-찜한 축제는 시작 7일 전, 하루 전, 당일에 알림함으로 알려 줘요. 축제가 끝나면 비슷한 축제를 대신 알려 줘요. 커뮤니티 게시판에서 다른 사람들과 축제 이야기를 나눌 수도 있어요.
+마음에 드는 축제는 하트를 눌러 찜해 두면 "나의 티켓"에 모여요. 찜한 축제는 시작 7일 전, 하루 전, 당일에 알림함으로 알려 주고, 축제가 끝나면 비슷한 축제를 대신 알려 줘요.
+
+내 정보 화면에서는 나의 티켓, 내 일정, 알림함으로 바로 갈 수 있고, 가입할 때 고른 취향도 언제든 바꿀 수 있어요.
+
+<p>
+  <img align="top" src="docs/images/likes.jpg" width="250" alt="찜한 축제 모음(나의 티켓)">
+  <img align="top" src="docs/images/notifications.jpg" width="250" alt="알림함">
+  <img align="top" src="docs/images/my-page.jpg" width="250" alt="내 정보 화면">
+</p>
+
+### 5. 커뮤니티에서 이야기 나누기
+
+다녀온 축제의 팁이나 후기, 가고 싶은 축제 이야기를 게시판에 올리고 댓글로 나눌 수 있어요.
+
+<p>
+  <img align="top" src="docs/images/community-list.jpg" width="250" alt="커뮤니티 글 목록">
+  <img align="top" src="docs/images/community-list-2.jpg" width="250" alt="커뮤니티 글 목록 이어서">
+  <img align="top" src="docs/images/community-post.jpg" width="250" alt="커뮤니티 글과 댓글">
+</p>
 
 ## 어떻게 만들었나
 
